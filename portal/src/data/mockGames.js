@@ -204,8 +204,8 @@ export const MOCK_GAMES = [
   {
     id: 'unlisted-assassin-incremental',
     slug: 'assassin-incremental',
-    title: 'Assassin Incremental',
-    description: 'A cosy action RPG about a quick-footed assassin: hop from a tutorial island to a harbour town and a sunny desert, dodge charming bosses, dress up in full sets, and light the Great Lamps again.',
+    title: 'Cloverheim',
+    description: 'A cosy action RPG about a quick-footed assassin: sail from a small island to harbour towns, a royal capital, deserts, misty moors and a haunted city, dodge charming bosses, dress up in full sets, and light the Great Lamps again.',
     how_to_play: 'Click or use WASD to move; attacks are automatic. Press 1 to 4 for skills, Space to dodge backwards and Q for a potion. On a phone, drag to move and tap the buttons. Progress saves in your browser.',
     category: 'rpg',
     thumbnail_url: null,
